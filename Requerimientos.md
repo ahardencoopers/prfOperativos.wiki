@@ -1,5 +1,5 @@
 # Objetivo: Crear un simulador de manejador de memoria virtual utilizando paginacion y politica de reemplazo
-FIFO 2nd chance.
+# FIFO 2nd chance.
 
 Se necesita tener una memoria real de 2048 bytes 
 Se necesita tener una memoria swap de 4096 bytes. 
