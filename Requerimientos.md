@@ -12,7 +12,7 @@ La manera en que se cargan procesos a memoria es de un archivo en disco (puede s
 Cada proceso puede hacer varias solicitudes de los siguientes tipos.
 
 
-**Pedir ser cargado en memoria**
+**Pedir ser cargado en memoria COMPLETADO**
 _Formato_: P cantBytes idProceso
 Donde P indica la instruccion, cantBytes es el tamanio en bytes del proceso y idProceso es el identificador unico del proceso. 
 
