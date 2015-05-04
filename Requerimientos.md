@@ -11,9 +11,11 @@ La manera en que se cargan procesos a memoria es de un archivo en disco (puede s
 
 Cada proceso puede hacer varias solicitudes de los siguientes tipos.
 
+## ----COMPLETADO
 **Pedir ser cargado en memoria**
 _Formato_: P cantBytes idProceso
 Donde P indica la instruccion, cantBytes es el tamanio en bytes del proceso y idProceso es el identificador unico del proceso. 
+## ----COMPLETADO----
 
 _Accion_: El programa debe de alojar la cantidad correcta de marcos de memoria real para el tamanio del proceso. En caso de estar llena la memoria primero debe de alojar marcos utilizando la politica de reemplazo y mandar las paginas a marcos de memoria swap, y cuando haya espacio colocar el proceso en memoria.
 
